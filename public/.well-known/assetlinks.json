@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zoovo.zoovo",
+      "sha256_cert_fingerprints": [
+        "4D:54:55:51:AC:53:28:F8:47:4D:EB:25:59:F1:44:AB:14:F9:6B:D0:75:38:4D:55:80:B5:62:75:E1:C2:2A:81",
+        "92:3B:65:DF:77:9C:CD:5F:D4:40:AF:D5:AC:A9:65:85:AC:0D:CD:24:EF:45:D6:7D:B1:70:3B:DF:81:F7:95:F6"
+      ]
+    }
+  }
+]
